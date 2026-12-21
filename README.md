@@ -94,15 +94,13 @@ AscentLabs_Task1/
 ├── README.md
 └── .gitignore
 
-Screenshots
+## Screenshots
 
-1. Magic 8-Ball — Terminal Sample Run
+### Magic 8-Ball — Terminal Sample Run
 
-"Terminal Sample Run" (screenshots/sample-run.png)
+The screenshot below shows two questions, their randomly generated answers, and the `quit` command.
 
-2. Magic 8-Ball — Website Interface
-
-"Magic 8-Ball Website" (screenshots/website.png)
+![Magic 8-Ball Terminal Sample Run](screenshots/sample-run.jpg)
 
 Live Project
 
